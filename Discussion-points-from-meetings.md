@@ -1,0 +1,36 @@
+- [ ] We need to run Jake's code again using the locations from the NDA dataset
+    - [ ] need to generate a list of coordinates by year
+- [x] Jake can you share the code you run for one point?
+    - [x] where are you getting slope and aspect?
+        - Pat's estimates on the ground
+    - [x] Any idea how to run for a giant bunch of points?
+       - No
+    - [x] Can you get soil and air in one output?
+        - [x] If not what is in soil
+            - set usrhyt to 2.5 cm or 0.025m
+        - [x] They are not the same, but are close
+            - 
+- It would be interesting to duplicate the simulations shown on the nichmapr github 
+    - https://mrke.github.io/
+- We had planned on generating nichmapr data for all NV points.  
+  - [x] What about using existing grid data to avoid having to generate and store very large numbers of very similar points?
+      - Existing grid is probably too coarse
+          - Comes down to whether 
+              - for nymphs and adults: whether they move more than 11-15 miles to transit more than one grid square
+              - for egg through adult: whether there is much variance locally
+      - 10 arc minute grid points found in microclim_usa are used in some papers
+          - I calculated what is below by 
+              - calculating distances and area from 7.5 and 10 arc minute grids I downloaded and interpolating between them
+      - 0.04 (1/24th) degree gridMET weather data is ~4km 
+          - used for both weather and DEM data
+          - It seems likely that nymphs and adults will move across squares
+          - There may be no point at looking at any finer scale than this
+      - 7.5 arc minute
+          - 8-11 mi (13-18 km) linear distance between points
+          - 97 mi^2 (253 km^2) area per grid square
+      - 15 arc minute
+          - 17-23 mi (27-37 km) linear distance between points
+          - 395 mi^2 (1024 km^2) area per grid square
+      -  10 arc minutes is 2/3 of above
+          - 11-15 mi (27-37 km) linear distance between points
+          - 176 mi^2 (455 km^2) area per grid square
