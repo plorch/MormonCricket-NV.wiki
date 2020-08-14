@@ -1,0 +1,10 @@
+- [ ] What fields do we want to get from all files
+- [x] Strategy for deciding how to include points from the many years?
+  - [x] Webex with Curtis and(?) Jeff?
+  - [x] Figuring out how to eliminate dups
+      - [x] remove identical in order 
+          - [x] If Lat and long and date equal, take from source with most info
+- [ ] Federal presence/absence and density data?
+- [ ] Aerial spraying data
+- [ ] Before spending too much time on using NDA Treatment data, look at small scale study to see if it matters
+    - [ ] How do we do this?
