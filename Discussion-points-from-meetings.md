@@ -9,7 +9,6 @@
         - [x] If not what is in soil
             - set usrhyt to 2.5 cm or 0.025m
         - [x] They are not the same, but are close
-            - 
 - It would be interesting to duplicate the simulations shown on the nichmapr github 
     - https://mrke.github.io/
 - We had planned on generating nichmapr data for all NV points.  
