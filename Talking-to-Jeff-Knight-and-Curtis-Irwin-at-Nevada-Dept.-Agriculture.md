@@ -1,0 +1,26 @@
+- [x] What is stored in GPS field (looks like state plane coords and altitude in feet?)
+    - These are lat long in DDmm.mmmmmm or DDDmm.mmmmmm format, where D is degrees and m is minutes for Lat and Long.
+- [x] What are 2003 files ending in a?
+    - These seem to be where they tried to extract Lat, Long.  Not sure why they are not wider.  Different person or workflow
+- [x] Why are there separate surveyed, treated, and other sheets some weeks but not all?
+    - These were parts of different workflows
+- [x] What are other files (when named they say QRY_grasshopper4 or 6)?
+    - Stopped trying to answer this, just found unique entries and merged in
+- [x] What are "An" columns where n is an integer 1:18
+    - These are the counts in 18 square foot samples used to estimate density (summed and /2)
+- [x] Figure out how to eliminate GH densities when needed
+    - Some files have them in a separate column, others use Species1 to say what PersqYd corresponds to
+- [x] What are Species1-3 == NA?
+  - [x] Look at stop name for MC or GH
+  - [x] If blank for density and GH in stop Id, probably unknown GH
+  - Jeff:  first 3 instars are good, 4 and 5 are subadult and not able to judge.
+  - [ ] Check with Jeff/Curtis about stopIDs without GH in them 
+    - See # StopId followup above
+- [ ] Are lat and long ever likely to not be equal but it actually be the same point?  Do we need to eliminate close ones?
+
+- Treated amounts where # and acres match may need to be changed to 44 lbs and 88 acres
+  - They use quarter and half bags.
+  - They should be spreading at 1/2 lb per acre
+
+- [x] Find the NAs that are data totals etc.
+- In later years count field is number per square yard
